@@ -1,0 +1,170 @@
+.resource-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 3rem;
+  color: var(--dark-violet);
+  width: 100%;
+}
+
+.resources-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  width: 100%;
+}
+
+.resource-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 25%;
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: var(--dark-violet);
+  color: white;
+}
+
+.resource-card span {
+  color: var(--lime);
+  font-weight: 500;
+}
+
+.resource-card a {
+  color: var(--lavender);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.resource-filtering {
+  display: flex;
+  width: 100%;
+  gap: 1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.resource-filtering > input {
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  width: 50%;
+  border: 1px solid var(--dark-violet);
+}
+
+.resource-filtering > div {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.5rem;
+}
+.resource-filtering > div > button {
+  padding: 0.5rem;
+  border-radius: 20px;
+  color: var(--violet);
+  background-color: white;
+  cursor: pointer;
+  font-weight: 700;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.resource-filtering > div > button:hover {
+  background-color: var(--violet);
+  color: white;
+}
+
+.resource-filtering > div > .active-resource-filter {
+  background-color: var(--violet);
+  color: white;
+}
+
+
+@media (max-width: 1024px) {
+
+  .resource-container{
+    padding:2rem;
+    gap:1.5rem;
+  }
+
+  .resources-list{
+    gap:1.5rem;
+  }
+
+  .resource-card{
+    width:30%;
+    padding:1.5rem;
+  }
+
+  .resource-filtering > input{
+    width:70%;
+  }
+
+  .resource-filtering > div{
+    flex-wrap:wrap;
+  }
+
+}
+
+@media (max-width: 768px) {
+  .resource-container{
+    padding:1.5rem;
+  }
+
+  .resources-list{
+    gap:1rem;
+  }
+
+  .resource-card{
+    width:47%;
+    padding:1.5rem;
+  }
+
+  .resource-filtering > input{
+    width:100%;
+  }
+
+  .resource-filtering > div{
+    flex-wrap:wrap;
+    gap:0.5rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .resource-container{
+    padding:1rem;
+    gap:1.5rem;
+  }
+
+  .resources-list{
+    flex-direction:column;
+    gap:1rem;
+  }
+
+  .resource-card{
+    width:100%;
+    padding:1rem;
+  }
+
+  .resource-filtering{
+    gap:1rem;
+  }
+
+  .resource-filtering > input{
+    width:100%;
+    padding:0.8rem 1rem;
+  }
+
+  .resource-filtering > div{
+    flex-wrap:wrap;
+    width:100%;
+    gap:0.5rem;
+  }
+
+  .resource-filtering > div > button{
+    padding:0.5rem 0.8rem;
+  }
+
+}

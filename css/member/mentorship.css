@@ -1,0 +1,621 @@
+
+.all-mentors{
+  display:flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap:2rem;
+  width: 100%;
+}
+
+.mentor{
+  padding: 2rem;
+  width:35%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  background-color: white;
+  border-radius: 20px;
+  gap:2rem;
+
+}
+
+.mentor-info{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap:1rem;
+}
+
+.mentor-info > span{
+  background-color: var(--lavender);
+  color:var(--violet);
+  width:50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;;
+  height:50px;
+  border-radius: 50%;
+}
+
+.mentor-info > div:first-of-type{
+  flex:1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.mentor-info > div:last-of-type{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.match-percent{
+  color:var(--violet);
+  font-weight: 700;
+}
+
+.mentor a{
+  width:100%;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 20px;
+  color:white;
+  background-color: var(--violet);
+  cursor: pointer;
+  text-align: center;
+}
+
+.book-mentorship-form{
+  padding: 2rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap:1rem;
+  flex-direction: column;
+  background-color: white;
+  color:var(--dark-violet)
+}
+
+.book-mentorship-form > textarea{
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--dark-violet);
+  width: 100%;
+   resize: none;
+}
+
+.book-mentorship-form > button{
+  width:100%;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  background-color: var(--dark-violet);
+  color:white;
+  cursor: pointer;
+  border:none;
+}
+
+
+/* pending - mentorship */
+
+.pending-mentorship{
+  width:100%;
+  display: flex;
+  padding: 2rem;
+  border-radius: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap:2rem;
+  background-color: white;
+  color:var(--dark-violet);
+}
+
+.pending-mentorship-info > div{
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex:1;
+  flex-direction: column;
+}
+
+.pending-mentorship-info{
+  width:100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap:1rem;
+}
+
+.pending-mentorship-info > span:first-of-type{
+  background-color: var(--violet);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color:white;
+  border-radius: 50%;
+}
+
+.pending-mentorship-info > span:last-of-type{
+  background-color: var(--light-blue);
+  padding: 0.5rem;
+  color:white;
+  border-radius: 20px;
+}
+.pending-mentorship >form{
+  width:100%;
+}
+.pending-mentorship > form > button{
+  background-color: var(--dark-violet);
+  padding: 1rem 1.5rem;
+  color:white;
+  cursor: pointer;
+  width:100%;
+  border: none;
+  border-radius: 10px;
+}
+
+.pending-mentorship-info > a{
+  background-color: var(--violet);
+  padding: 1rem 1.5rem;
+  color:white;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+}
+
+
+/* my progress - page */
+
+
+.progress-details{
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  padding: 2rem;
+  gap:2rem;
+  border-radius: 20px;
+  width:100%;
+  background-color: white;
+
+}
+
+.progress-header{
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: flex-start;
+  gap:1rem;
+  width:100%;
+}
+
+.progress-header > div{
+  display: flex;
+  width:100%;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap:1rem;
+
+}
+
+.progress-header > div > span{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height:50px;
+  background-color: var(--violet);
+  border-radius: 50%;
+  color:white;
+}
+
+.progress-details hr {
+    width: 100%;
+    border: 0;
+    border-top: 1px solid gray;
+    margin: 0;
+}
+
+.goal{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width:100%;
+  gap:1rem;
+}
+
+.goal i{
+  cursor: pointer;;
+}
+
+.goal > div{
+  flex:1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width:100%;
+}
+
+.goal-action {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+    color: #777;
+    padding: 8px;
+}
+
+.goal-action:hover {
+    color: #22a06b;
+}
+
+.goal-action.delete:hover {
+    color: #e74c3c;
+}
+
+
+.goal.completed h4{
+    text-decoration: line-through;
+    color:gray;
+}
+.goal.completed p{
+    color:gray;
+}
+.goal.completed i{
+     color:gray;
+}
+
+.goal-progress {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.progress-info h3 {
+    margin: 0;
+}
+
+.progress-info span {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #e8e8e8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: var(--light-blue);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.goal-progress p {
+    font-size: 14px;
+    color: #777;
+    margin-top: 8px;
+}
+
+
+/* feedback */
+
+.rate-your-mentor{
+  width:100%;
+  display: flex;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 20px;
+  color:var(--dark-violet);
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap:1rem;
+}
+
+.rate-your-mentor > form{
+  width:100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap:1rem;
+
+}
+.rate-your-mentor >form > textarea{
+  resize: none;
+  width:100%;
+  border: 1px solid var(--dark-violet);
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+}
+
+.rate-your-mentor > form> button{
+  width: 100%;
+  border: none;
+  background-color: var(--violet);
+  cursor: pointer;
+  font-weight: 700;
+  color:white;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+
+}
+.rate-your-mentor  .stars {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.5rem;
+}
+
+.rate-your-mentor  .stars span {
+    font-size: 40px;
+    color: gray;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.rate-your-mentor  span.active {
+    color: #ffc107;
+}
+.rate-your-mentor  span:hover {
+    transform: scale(1.2);
+}
+
+
+@media (max-width: 1024px) {
+  .all-mentors{
+    gap:1rem;
+    flex-wrap: wrap;
+  }
+
+  .mentor{
+    width:48%;
+    padding:1.5rem;
+    gap:1.5rem;
+  }
+
+  .mentor-info{
+    gap:0.8rem;
+  }
+
+  .mentor-info > span{
+    width:45px;
+    height:45px;
+    flex-shrink:0;
+  }
+
+  .book-mentorship-form{
+    padding:1.5rem;
+  }
+
+  .pending-mentorship{
+    padding:1.5rem;
+  }
+
+  .pending-mentorship-info{
+    gap:0.8rem;
+  }
+
+  .pending-mentorship-info > a{
+    padding:0.8rem 1rem;
+  }
+
+  .progress-details{
+    padding:1.5rem;
+  }
+
+  .rate-your-mentor{
+    padding:1.5rem;
+  }
+
+}
+@media (max-width: 768px) {
+
+  .all-mentors{
+    flex-direction: column;
+    gap:1.5rem;
+  }
+
+  .mentor{
+    width:100%;
+    padding:1.5rem;
+  }
+
+  .mentor-info > span{
+    width:50px;
+    height:50px;
+  }
+
+  .book-mentorship-form{
+    padding:1.5rem;
+  }
+
+  .pending-mentorship{
+    padding:1.5rem;
+    gap:1.5rem;
+  }
+
+  .pending-mentorship-info{
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .pending-mentorship-info > div{
+    min-width:150px;
+  }
+
+  .pending-mentorship-info > a{
+    margin-left:auto;
+  }
+
+  .progress-details{
+    padding:1.5rem;
+  }
+
+  .progress-header > div{
+    flex-wrap: wrap;
+  }
+
+  .goal{
+    align-items:flex-start;
+  }
+
+  .goal-progress{
+    flex-wrap:wrap;
+    gap:1rem;
+  }
+
+  .rate-your-mentor{
+    padding:1.5rem;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .mentor{
+    padding:1rem;
+    gap:1rem;
+  }
+
+  .mentor-info{
+    flex-wrap:wrap;
+    gap:0.8rem;
+  }
+
+  .mentor-info > span{
+    width:40px;
+    height:40px;
+  }
+
+  .mentor-info > div:last-of-type{
+    align-items:flex-end;
+  }
+
+  .mentor a{
+    padding:0.8rem 1rem;
+  }
+
+  .book-mentorship-form{
+    padding:1rem;
+  }
+
+  .book-mentorship-form > textarea{
+    padding:0.8rem 1rem;
+  }
+
+  .book-mentorship-form > button{
+    padding:0.8rem 1rem;
+  }
+
+  .pending-mentorship{
+    padding:1rem;
+    gap:1rem;
+  }
+
+  .pending-mentorship-info{
+    flex-direction:row;
+    flex-wrap:wrap;
+    gap:0.8rem;
+  }
+
+  .pending-mentorship-info > div{
+    min-width:0;
+    flex:1;
+  }
+
+  .pending-mentorship-info > span:first-of-type{
+    width:40px;
+    height:40px;
+    flex-shrink:0;
+  }
+
+  .pending-mentorship-info > span:last-of-type{
+    padding:0.4rem 0.6rem;
+  }
+
+  .pending-mentorship-info > a{
+    width:100%;
+    text-align:center;
+    margin-left:0;
+    padding:0.8rem 1rem;
+  }
+
+  .pending-mentorship > form > button{
+    padding:0.8rem 1rem;
+  }
+
+  .progress-details{
+    padding:1rem;
+    gap:1.5rem;
+  }
+
+  .progress-header > div{
+    gap:0.8rem;
+  }
+
+  .progress-header > div > span{
+    width:40px;
+    height:40px;
+    flex-shrink:0;
+  }
+
+  .goal{
+    gap:0.5rem;
+  }
+
+  .goal-progress{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .progress-info span{
+    font-size:18px;
+  }
+
+  .goal-action{
+    padding:5px;
+  }
+
+  .rate-your-mentor{
+    padding:1rem;
+  }
+
+  .rate-your-mentor > form > textarea{
+    padding:0.8rem 1rem;
+  }
+
+  .rate-your-mentor > form > button{
+    padding:0.8rem 1rem;
+  }
+
+  .rate-your-mentor .stars span{
+    font-size:32px;
+  }
+
+}

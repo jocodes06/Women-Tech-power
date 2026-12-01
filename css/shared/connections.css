@@ -1,0 +1,220 @@
+
+.connections-container {
+    width: 90%;
+    max-width: 75rem;
+    margin: 3rem auto;
+}
+
+.connections-section h2 {
+    color: var(--violet);
+    margin-bottom: 1.5rem;
+}
+
+.connections-list {
+    display: flex;
+    padding: 2rem 0rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.connection-card {
+    width:30%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.connection-card h3 {
+    color: var(--violet);
+}
+
+
+.connection-card button {
+    background-color: var(--violet);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding:1rem 1.5rem;
+    cursor: pointer;
+}
+
+.connection-card span {
+    color: #43865c;
+    background-color: #eaf5ed;
+    padding: 0.4rem 0.8rem;
+    border-radius: 2rem;
+}
+
+
+.pending-status {
+    color: #a66b19;
+    background: #fff3d9;
+    padding: 0.5rem 0.8rem;
+    border-radius: 2rem;
+}
+
+.connected-status {
+    color: #43865c;
+    background: #eaf5ed;
+    padding: 0.5rem 0.8rem;
+    border-radius: 2rem;
+}
+
+
+.request-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.request-actions form {
+    display: inline-block;
+    margin: 0;
+}
+
+.request-actions form button.accept-btn,
+.request-actions form button.decline-btn {
+    display: inline-block;
+    width: auto;
+    min-width: 6rem;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 0.625rem;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.request-actions form button.accept-btn {
+    background-color: var(--violet) !important;
+    color: white !important;
+}
+
+.request-actions form button.decline-btn {
+    background-color: #f1e9f2 !important;
+    color: var(--violet) !important;
+}
+
+.request-actions form button.accept-btn:hover {
+    background-color: #684078 !important;
+}
+
+.request-actions form button.decline-btn:hover {
+    background-color: #e5d7e9 !important;
+}
+
+
+
+@media (max-width: 1024px) {
+
+  .connections-container{
+    width:95%;
+    margin:2rem auto;
+  }
+
+  .connections-list{
+    gap:1rem;
+  }
+
+  .connection-card{
+    width:31%;
+    padding:1.5rem;
+  }
+
+  .connection-card button{
+    padding:0.8rem 1rem;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+  .connections-container{
+    width:95%;
+  }
+
+  .connections-list{
+    gap:1rem;
+  }
+
+  .connection-card{
+    width:48%;
+    padding:1.5rem;
+  }
+
+  .request-actions{
+    flex-wrap:wrap;
+    gap:0.5rem;
+  }
+
+  .request-actions form{
+    flex:1;
+  }
+
+  .request-actions form button.accept-btn,
+  .request-actions form button.decline-btn{
+    width:100%;
+    min-width:0;
+    padding:0.7rem 1rem;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+  .connections-container{
+    width:95%;
+    margin:1.5rem auto;
+  }
+  .connections-section h2{
+    margin-bottom:1rem;
+  }
+
+  .connections-list{
+    flex-direction:column;
+    padding:1rem 0;
+    gap:1rem;
+  }
+
+  .connection-card{
+    width:100%;
+    padding:1rem;
+    gap:0.8rem;
+  }
+
+  .connection-card button{
+    width:100%;
+    padding:0.8rem 1rem;
+  }
+
+  .connection-card span{
+    padding:0.4rem 0.6rem;
+  }
+
+  .pending-status, .connected-status{
+    padding:0.4rem 0.6rem;
+  }
+
+  .request-actions{
+    width:100%;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0.5rem;
+  }
+
+  .request-actions form{
+    width:100%;
+  }
+
+  .request-actions form button.accept-btn,
+  .request-actions form button.decline-btn{
+    width:100%;
+    padding:0.8rem 1rem;
+  }
+
+}

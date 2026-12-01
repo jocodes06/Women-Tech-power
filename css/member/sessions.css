@@ -1,0 +1,225 @@
+
+/* book session */
+
+.book-session-nav > a{
+  display: flex;
+  width:100%;
+  gap:1rem;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  color:var(--dark-violet)
+
+}
+
+.book-session-form{
+  padding: 2rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap:1rem;
+  flex-direction: column;
+  background-color: white;
+  color:var(--dark-violet)
+}
+
+.book-session-form > input, .book-session-form > textarea, .book-session-form > select{
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--dark-violet);
+  width: 100%;
+}
+
+.book-session-form > textarea{
+  resize: none;
+}
+
+.book-session-form > button{
+  width:100%;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  background-color: var(--dark-violet);
+  color:white;
+  cursor: pointer;
+  border:none;
+}
+
+/* my sessions */
+
+.upcoming-sessions, .past-sessions{
+  width:100%;
+  padding: 2rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap:1rem;
+  flex-direction: column;
+  background-color: white;
+  color:var(--dark-violet);
+
+}
+
+
+.upcoming-sessions >hr, .past-sessions >hr{
+  color:var(--dark-violet);
+  width: 100%;
+}
+
+.booking{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap:1rem;
+  justify-content: space-between;
+}
+
+.booking > div{
+  display: flex;
+  flex:1;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.bk-inital{
+  width:50px;
+  height:50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 700;
+  background-color: var(--violet);
+  color:white;
+}
+
+.booking button{
+  color:white;
+  cursor: pointer;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--dark-violet);
+}
+
+.bk-status{
+  padding: 0.5rem;
+  background-color: var(--dark-blue);
+  color:var(--light-blue);
+  border-radius: 20px;
+}
+
+
+@media (max-width: 1024px) {
+
+
+  .book-session-form{
+    padding:1.5rem;
+  }
+
+  .book-session-form > input, .book-session-form > textarea, .book-session-form > select{
+    padding:1rem;
+  }
+
+
+  .upcoming-sessions, .past-sessions{
+    padding:1.5rem;
+  }
+
+  .booking{
+    gap:0.8rem;
+  }
+
+  .booking button{
+    padding:0.8rem 1rem;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+
+  .book-session-nav > a{
+    gap:0.8rem;
+  }
+
+  .book-session-form{
+    padding:1.5rem;
+  }
+
+
+  .upcoming-sessions, .past-sessions{
+    padding:1.5rem;
+  }
+
+  .booking{
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .booking > div{
+    min-width:150px;
+  }
+
+  .booking button{
+    margin-left:auto;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .book-session-nav > a{
+    gap:0.5rem;
+  }
+
+  .book-session-form{
+    padding:1rem;
+    gap:1rem;
+  }
+
+  .book-session-form > input, .book-session-form > textarea, .book-session-form > select{
+    padding:0.8rem 1rem;
+  }
+
+  .book-session-form > button{
+    padding:0.8rem 1rem;
+  }
+  .upcoming-sessions, .past-sessions{
+    padding:1rem;
+    gap:1rem;
+  }
+
+  .booking{
+    flex-direction: column;
+    align-items: flex-start;
+    gap:0.8rem;
+  }
+
+  .booking > div{
+    width:100%;
+    min-width:0;
+  }
+
+  .bk-inital{
+    width:40px;
+    height:40px;
+    flex-shrink:0;
+  }
+
+  .booking button{
+    width:100%;
+    padding:0.8rem 1rem;
+    margin-left:0;
+  }
+
+  .bk-status{
+    padding:0.4rem 0.6rem;
+  }
+
+}
